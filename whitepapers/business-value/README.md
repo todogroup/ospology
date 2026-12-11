@@ -24,7 +24,7 @@ The [approved proposal and rationale](https://github.com/todogroup/governance/bl
 
 ## How can people contribute to date?
 
-We are meeting bi-weekly on Fridays. You can check our next meeting in our [calendar](https://todogroup.org/community/meetings/#calendar). Async communication happens in our TODO Slack within the #wg-oss-in-business channel
+We are meeting bi-weekly on Mondays. You can check our next meeting in our [calendar](https://todogroup.org/community/meetings/#calendar). Async communication happens in our TODO Slack within the #wg-oss-in-business channel
 
 ## Displaying the Guide as Website
 
