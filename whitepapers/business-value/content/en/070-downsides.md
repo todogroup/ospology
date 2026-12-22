@@ -91,7 +91,34 @@ In addition, you should open source projects that are going to continue to be im
 
 ### The Cyber Resilience Act (CRA) when publishing software
 
+When you ship software on its own or as part of a product, who monitors its dependencies, fixes vulnerabilities and gets updates to customers? The EU Cyber Resilience Act (CRA) is one example of legislation that makes product security a business responsibility. Using open source components does not remove a manufacturer's responsibilities for the finished product.
+
+Before release, ask product and legal teams to assess how the software reaches the market and what role your organisation plays. Price alone does not settle whether distribution is part of a commercial activity. For example, a free SDK may support a paid cloud service.
+
+In an open core business, identify which security work the community and paid editions share and where either edition needs additional work. This can help avoid duplicating efforts while accounting for differences between offerings.
+
 ## Legislative risks related to open source software
+
+Requirements vary across markets. Ask who owns each applicable obligation and how the team can demonstrate that it meets it. Use risk to prioritise fixes, not to decide which obligations to meet.
+
+Consider a product that relies on a library maintained by volunteers. If the library stops receiving security fixes, your team may need to maintain a fork or replace it at short notice.
+
+Before committing to a customer support period:
+
+- **Check maintenance capacity.** Identify critical dependencies, their support arrangements and who will act if upstream support ends.
+- **Work with maintainers.** Agree on a confidential reporting route, contribute fixes and tests upstream, and budget for maintenance where needed. A shared fix can spare several product teams from maintaining separate patches.
+- **Keep a record.** Track which releases contain the affected component, the upstream fix and when customers received the update. This helps teams answer procurement questions and demonstrate how they handled a vulnerability.
+
+Working with upstream maintainers is more than a gesture of goodwill. It can reduce maintenance costs, improve transparency and help organisations meet their product security responsibilities.
+
+SPDX, OpenSSF Scorecard and OpenChain frameworks can be directly relevant to due diligence and documentation. Choose approaches that fit the evidence you need.
+
+### Further reading
+
+- [European Commission — Cyber Resilience Act and Open Source](https://digital-strategy.ec.europa.eu/en/policies/cra-open-source)
+- [Open Regulatory Compliance (ORC) Working Group](https://orcwg.org/)
+
+This overview is intended to raise awareness and does not constitute legal advice.
 
 ## How to properly budget or allocate resources for OSPOs?
 
