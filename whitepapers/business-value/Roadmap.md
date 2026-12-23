@@ -1,44 +1,20 @@
-# OSS for Business Whitepaper Roadmap
+# OSS in Business Guide Roadmap
 
-Contributors working on the OSS in Business Whitepaper can use this roadmap that establishes an estimated timeline and track milestones achieved overtime. This roadmap is linked to the readme.md file.
-The roadmap file entails the following details in a structured format with the tag of the group leads responsible for specific sections.
+Here's what the OSS in Business Working Group has done so far, and what's coming next. We follow the workflow in our [charter](CHARTER.md): first the Community Edition for open source managers and leaders, then, once it's mature, a shorter C-level Edition for executives.
 
-|    | **Phase**                | **Timeline**          | **Tasks**                                                                                                                                                           |
-|----|---------------------------|-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ✅ | Initial Discussions       | May - September 2024 | <ul><li>Conduct initial group meetings, discussions, and orientation during touchpoint calls.</li><li>Gather group feedback and gauge interest in participation.</li><li>Formalize the proposal and share it with the Steering Committee (SC) to request the creation of an official working group.</li></ul> |
-| ✅ | Working Group Setup       | September - December 2024 | <ul><li>Establish the working group.</li><li>Define the whitepaper outline and set the overall mission statement.</li><li>Set up the working repository and communication channels.</li></ul> |
-| 🗂️ | Chair Recruitment         | January - February 2025 | <ul><li>Recruit group chairs for each section.</li><li>For each section, chairs need to work with group participants to define the scope, milestones and preferred format for gathering and publishing content in the working repository.</li></ul> |
-| 🗂️ | Monthly Progress          | March - September 2025 | <ul><li>Chairs present their group’s progress during monthly touchpoint meetings starting in March.</li><li>Document group progress and share updates with the TODO Steering Committee for review, guidance, and support as needed.</li><li>Include new terms introduced during content creation in the glossary.md file as they appear.</li></ul> |
-| 🗂️ | Resource Aggregation      | September - October 2025 | <ul><li>Schedule a special working group meeting with all chairs and project managers to finalize resource aggregation and merge all sections into a comprehensive whitepaper.</li><li>Share a draft version of the whitepaper (not proofread) with the SC for final review.</li></ul> |
-| 🗂️ | Proofreading & Design     | October - December 2025 | <ul><li>Transfer the whitepaper to a Google Doc for the LF staff to proofread and design, ensuring adherence to TODO brand guidelines.</li><li>LF staff coordinate the distribution of the final whitepaper PDF across LF communication channels.</li></ul> |
+✅ Done · 🔄 In progress · 🗂️ Planned
 
-# Suggested Format for Each Section
+| | Phase | When | What happens |
+|---|---|---|---|
+| ✅ | Getting started | May - September 2024 | We talked through the idea in the TODO Group's Touchpoint calls and proposed the working group to the Steering Committee. |
+| ✅ | Setting up the group | September - December 2024 | We set up the working group, its repository, and its channels, and agreed on a first plan for the guide. |
+| ✅ | Shaping the guide | August 2025 - March 2026 | We wrote the table of contents, set up the Hugo website, added the first full chapter (on how open source drives business, and the business models built around it), and agreed on our [charter](CHARTER.md). |
+| ✅ | Writing the first draft | March - October 2026 | We wrote the chapters on background, benefits, risks, open source in modern engineering, and digital sovereignty, plus our first case study, on Spotify and Backstage. Most of the drafting happened in a Google Doc with peer review. |
+| ✅ | Launching the website | October - November 2026 | We added the TODO Group branding, diagrams, and the chapter on buying open source, and launched [ossbusinessguide.todogroup.org](https://ossbusinessguide.todogroup.org), which shows the latest version from this repository. |
+| 🔄 | Finishing the Community Edition | Now | Fill in the parts still marked TODO in the [table of contents](https://ossbusinessguide.todogroup.org/010-toc/). That includes talking to business stakeholders, the Cyber Resilience Act and other laws, budgeting for OSPOs, more case studies, and a conclusion. We'd also like to cover how to put a number on the value of open source ([#693](https://github.com/todogroup/ospology/issues/693)). The [open issues](https://github.com/todogroup/ospology/issues?q=is%3Aissue%20is%3Aopen%20label%3Aoss-in-business-guide) have the details. |
+| 🗂️ | Publishing the Community Edition | When the guide is ready | Publish the finished Community Edition on the TODO Group website. Linux Foundation staff will check the text, design it, and turn it into a PDF. |
+| 🗂️ | C-level Edition | After the Community Edition | Turn the most important parts of the Community Edition into a shorter edition for business leaders and executives, likely as a PDF. |
 
-When adding content to this working repository, please use Markdown. Each section should correspond to a column shown in our [outline](https://github.com/todogroup/ospology/tree/main/whitepapers/business-value#initial-outline) and have its own separate Markdown file. If the Markdown file has not been created yet, please submit a PR with the new file using the exact name shown below.
+Want the story behind these steps? Our [2026 recap](https://todogroup.org/blog/2026-12-18-oss-in-business-2026-recap/) on the TODO Group blog covers what happened this year and what we'd like to do next. Ideas for later versions of the guide, like the impact of generative AI, are collected in the [v2 roadmap](https://github.com/todogroup/ospology/issues/823).
 
-File Location  `ospology / whitepapers / business-value /`
-
-📁 .. <br>
-├── README.md <br>
-├── glossary.md <br>
-├── engineering-vs-business-driven.md <br>
-├── misconceptions-challenges.md <br>
-├── communicating-engineering-to-business-value.md <br>
-├── business-case-studies.md <br>
-├── future-work.md <be>
-
-# Markdown File Suggested Content
-
-To populate content on each markdown file, you can use this suggested format:
-
-<summary><h2> Engineering Driven vs Business Driven in Open Source </h2></summary>
-
-- Overview
-- Engineering Driven Projects
-- Business Driven Projects
-- Comparisons
-- Conclusions
-
-> Started: 12th January || To be Completed: 20th January || Lead by: @harmonyelendu.
-
-With this structure, the group aims to establish a clear direction for participants, including group chairs and working group participants.
+If you'd like to help with any of this, the [contributing guide](CONTRIBUTING.md) explains how.

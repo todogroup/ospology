@@ -27,7 +27,7 @@ The group may later support the creation of a **C-level Edition** derived from t
 
 ### Clarification on the open source managers and leaders edition and C-level Edition
 
-The Community Edition is the foundational deliverable of this working group and the main space for collaborative development, review, and knowledge sharing. The Enterprise Edition will build on the Community Edition as phase 2 of the workflow.
+The Community Edition is the foundational deliverable of this working group and the main space for collaborative development, review, and knowledge sharing. The C-level Edition will build on the Community Edition as phase 2 of the workflow.
 
 ## Roles and Responsibilities
 

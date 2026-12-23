@@ -9,7 +9,7 @@ This repository hosts multiple projects and event frameworks under the TODO Grou
 | Project | Contributing Guide | Description |
 |---------|-------------------|-------------|
 | 📖 OSPO Book | [ospo-book/CONTRIBUTING.md](ospo-book/CONTRIBUTING.md) | The OSPO Book — a practical guide for OSPOs |
-| 📄 Business Value Whitepaper | [whitepapers/business-value/CONTRIBUTING.md](whitepapers/business-value/CONTRIBUTING.md) | Whitepaper on the business value of OSPOs |
+| 📄 OSS in Business Guide | [whitepapers/business-value/CONTRIBUTING.md](whitepapers/business-value/CONTRIBUTING.md) | A guide to the business value of open source |
 | 📄 OSPO Lifecycle Whitepaper | [whitepapers/ospo-lifecycle/README.md](whitepapers/ospo-lifecycle/README.md) | Whitepaper on the OSPO lifecycle |
 | 📰 Newsletter | [newsletter/README.md](newsletter/README.md) | Monthly OSPO community newsletter |
 | 🗺️ OSPO Mind Map | [ospo-mindmap/README.md](ospo-mindmap/README.md) | Visual representation of OSPO responsibilities |
